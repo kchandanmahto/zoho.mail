@@ -1,0 +1,14 @@
+# Ignore environment files and Python artifacts
+.env
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+dist/
+build/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
